@@ -1,0 +1,49 @@
+Java Backend Developer - Devstract
+Location: [Remote / Hybrid / City, Country]
+
+Employment Type: Full-Time
+
+Experience Level: Mid-to-Senior (3+ years)
+
+Role Overview
+We are looking for a Java Backend Developer to design, build, and maintain scalable server-side applications and APIs. You will own core backend services, optimize database performance, and collaborate closely with frontend engineers, product managers, and DevOps to deliver reliable, high-throughput systems.
+
+Key Responsibilities
+API & Service Development: Design, develop, and maintain RESTful APIs and microservices using Java and Spring Boot.
+
+Database Architecture & Optimization: Model relational and non-relational schemas, write efficient SQL queries, and manage database migrations while ensuring data integrity and low latency.
+
+System Reliability & Performance: Troubleshoot production bottlenecks, implement robust error handling, and write comprehensive unit and integration tests.
+
+Security & Authentication: Implement secure authentication and authorization workflows (e.g., OAuth2, JWT, RBAC) and follow secure coding best practices.
+
+Collaboration & Code Quality: Participate in architectural reviews, conduct thorough code reviews, and contribute to CI/CD pipelines and containerized deployments.
+
+Required Qualifications
+Core Stack: 3+ years of hands-on experience with Java (Java 17 or 21+) and the Spring ecosystem (Spring Boot, Spring Data JPA, Spring Security).
+
+Databases: Strong proficiency in relational databases such as PostgreSQL or MySQL, including indexing, query optimization, and transaction management.
+
+API Design: Proven track record of building clean, well-documented REST APIs (OpenAPI/Swagger) and integrating third-party services.
+
+DevOps & Tooling: Experience with Git, Docker, build tools (Maven or Gradle), and CI/CD workflows.
+
+Testing: Solid understanding of automated testing frameworks (JUnit 5, Mockito, Testcontainers).
+
+Preferred Qualifications (Nice to Have)
+Experience with message brokers and asynchronous processing (e.g., Kafka, RabbitMQ, or SQS).
+
+Familiarity with NoSQL databases (e.g., MongoDB) and distributed system patterns.
+
+Cloud deployment experience on AWS, GCP, or Azure.
+
+Knowledge of multi-tenant architectures or payment gateway integrations.
+
+What We Offer
+Competitive salary and performance-based bonuses.
+
+Flexible working hours and remote-friendly culture.
+
+Comprehensive health insurance and paid time off.
+
+Annual budget for courses, certifications, and conferences.

@@ -1,0 +1,14 @@
+Backend Developer (Node.js) - ShopRoute
+
+ShopRoute is a multi-vendor marketplace for home goods in Pakistan. We're looking for a backend developer to help us scale order processing. Today one order can include items from several sellers, and we need to split payments to each seller automatically.
+
+Requirements:
+- 2+ years with Node.js and Express or NestJS
+- PostgreSQL and schema design
+- Redis, background jobs/queues
+- Payment integrations (Stripe or similar)
+- REST API design, JWT auth
+
+Nice to have: Docker, AWS
+
+Send your CV to hiring@shoproute.pk. Contact: Ayesha Khan, Talent Lead.

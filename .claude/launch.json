@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "applykit",
+      "runtimeExecutable": "applykit/.venv/Scripts/python.exe",
+      "runtimeArgs": ["-m", "streamlit", "run", "applykit/app.py", "--server.headless", "true", "--server.port", "8502", "--browser.gatherUsageStats", "false"],
+      "port": 8502
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+Full Stack Engineer – Java Spring Boot & React
+
+Medly builds a SaaS for clinics: appointment booking, patient records and billing. We are hiring a full stack engineer to work across our Spring Boot services and React frontend.
+
+Must have:
+- Java 17+, Spring Boot, Spring Security
+- React or Next.js, TypeScript
+- PostgreSQL, Flyway migrations
+- Role-based access control
+
+Nice to have: Docker, Kubernetes, AWS

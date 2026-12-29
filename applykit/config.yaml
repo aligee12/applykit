@@ -1,0 +1,55 @@
+# ApplyKit settings. Edit freely; the app reads this on every run.
+
+paths:
+  playbook_dir: data/playbook
+  resumes_dir: data/resumes
+  library_dir: data/library
+  history_dir: history
+  prompts_dir: prompts
+
+# Body limits per channel. "words" or "chars".
+limits:
+  email:            {unit: words, max: 130}
+  indeed:           {unit: words, max: 130}
+  whatsapp:         {unit: words, max: 70}
+  linkedin_message: {unit: words, max: 80}
+  linkedin_note:    {unit: chars, max: 200}
+  upwork:           {unit: words, max: 150}
+
+# Case-insensitive. "proven track record" is allowed only if it appears word for word in the chosen resume.
+banned_phrases:
+  - I am excited to apply
+  - passionate
+  - I am confident
+  - leverage
+  - dynamic
+  - fast-paced
+  - I look forward to hearing from you
+  - hardworking
+  - team player
+  - results-driven
+  - synergy
+  - delve
+  - proven track record
+
+allowed_if_in_resume:
+  - proven track record
+
+# Whole-platform totals (not his own work); never "I built ..." next to them.
+team_scale_numbers: ["2,058", "566"]
+
+# The email/Indeed word limit counts the body only, up to this signature line.
+signature_start: Syed Ali Akbar
+
+# How many of the chosen resume's bullets (best keyword match with the job) the writer sees as swap candidates
+resume_bullets: 5
+
+temperature:
+  draft: 0.3
+  analysis: 0.0
+  check: 0.0
+
+max_revisions: 2
+parallel_channels: 2    # channels drafted at once; lower to 1 if the free tier keeps rate limiting
+drift_threshold: 0.30   # share of non-bracket template text that may change before DRIFT
+reasoning_effort: low   # gpt-oss models only: low keeps runs fast and inside the free tier's token budget

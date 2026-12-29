@@ -1,0 +1,5 @@
+Need a developer to finish our Next.js + Node marketplace
+
+We have a half-built marketplace (Next.js frontend, Node/Express API, PostgreSQL). Sellers list products and buyers check out with Stripe. The previous developer left. Checkout fails sometimes when two buyers buy the last item at the same time, and seller payouts are still done manually every Friday. We want payouts to happen automatically after delivery.
+
+Budget: fixed price, milestone based. Looking to start ASAP.
